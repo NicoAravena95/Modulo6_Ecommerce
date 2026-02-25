@@ -1,6 +1,6 @@
 # Ecommerce Django
 
-Proyecto de aprendizaje desarrollado con Django. Incluye autenticación de usuarios y una vista de productos protegida.
+Prueba modulo 6 , Desarrollo de Aplicaciones Web con Python Django. Incluye autenticación de usuarios y una vista de productos protegida.
 
 ## Tecnologías
 
@@ -13,7 +13,7 @@ Proyecto de aprendizaje desarrollado con Django. Incluye autenticación de usuar
 **1. Clonar o descargar el proyecto**
 
 ```bash
-git clone <url-del-repo>
+git clone <https://github.com/NicoAravena95/Modulo6_Ecommerce>
 cd modulo6_Ecommerce
 ```
 
