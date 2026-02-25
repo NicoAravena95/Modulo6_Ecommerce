@@ -2,6 +2,8 @@
 
 Prueba modulo 6 , Desarrollo de Aplicaciones Web con Python Django. Incluye autenticación de usuarios y una vista de productos protegida.
 
+**Autor:** Nicolas Aravena Cruces
+
 ## Tecnologías
 
 - Python 3
