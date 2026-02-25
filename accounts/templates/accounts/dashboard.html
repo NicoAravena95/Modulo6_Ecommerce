@@ -1,0 +1,44 @@
+{% extends 'accounts/base.html' %}
+{% block title %}Dashboard{% endblock %}
+{% block content %}
+<div class="row g-4">
+    <div class="col-12">
+        <div class="card shadow-sm border-0">
+            <div class="card-body p-4">
+                <h3 class="fw-bold">Panel de usuario 👤</h3>
+                <p class="text-muted">Bienvenido de vuelta, <strong>{{ user.username }}</strong>. Esta es tu área privada.</p>
+            </div>
+        </div>
+    </div>
+    <div class="col-md-4">
+        <div class="card text-white bg-primary shadow-sm">
+            <div class="card-body">
+                <h5 class="card-title">Productos</h5>
+                <p class="card-text">Visualiza el catálogo disponible.</p>
+                <a href="{% url 'productos' %}" class="btn btn-light btn-sm">Ver productos</a>
+            </div>
+        </div>
+    </div>
+    <div class="col-md-4">
+        <div class="card text-white bg-success shadow-sm">
+            <div class="card-body">
+                <h5 class="card-title">Mi cuenta</h5>
+                <p class="card-text">Usuario: <strong>{{ user.username }}</strong></p>
+                <p class="card-text mb-0">Email: {{ user.email|default:"No registrado" }}</p>
+            </div>
+        </div>
+    </div>
+    <div class="col-md-4">
+        <div class="card text-white bg-danger shadow-sm">
+            <div class="card-body">
+                <h5 class="card-title">Cerrar sesión</h5>
+                <p class="card-text">¿Deseas salir de la plataforma?</p>
+                <form method="post" action="{% url 'logout' %}">
+                    {% csrf_token %}
+                    <button type="submit" class="btn btn-light btn-sm">Logout</button>
+                </form>
+            </div>
+        </div>
+    </div>
+</div>
+{% endblock %}
